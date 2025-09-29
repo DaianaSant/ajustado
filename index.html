@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rita Lee - Rainha do Rock Brasileiro</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const hamburger = document.querySelector('.hamburger');
+            const navLinks = document.querySelector('.nav-links');
+            hamburger.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+            });
+        });
+    </script>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="./img/icon.jpg" class="logo">RITA<span>LEE</span></a>
+            <div class="hamburger">☰</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#musicas">Músicas</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Mania de RITA LEE</h1>
+            <p>Um belo dia resolvi MUDAR!</p>
+            <a href="#projetos" class="btn">Ver Portfólio</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Sobre RITA LEE</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="./img/RITA LEE.jpg" alt="Rita Lee">
+                </div>
+                <div class="about-text">
+                    <h3>Rita Lee Jones de Carvalho</h3>
+                    <p>foi uma cantora, compositora, multi-instrumentista e escritora brasileira, considerada a “Rainha do Rock Brasileiro”.</p>
+                    <p>Nascida em São Paulo, iniciou sua carreira nos anos 1960 como integrante do grupo Os Mutantes, que marcou a Tropicália. Na década de 1970 seguiu carreira solo, em parceria com Roberto de Carvalho, criando sucessos que misturavam rock, pop e MPB.</p>
+                    <p>Com músicas irreverentes, letras ousadas e uma presença única, tornou-se ícone cultural e símbolo de liberdade.</p>
+                    <p>Entre seus maiores sucessos estão <em>Ovelha Negra</em>, <em>Lança Perfume</em>, <em>Mania de Você</em> e <em>Amor e Sexo</em>.</p>
+                    <p>Além da música, também escreveu livros e se destacou pelo ativismo em defesa dos animais e do meio ambiente.</p>
+                    <p>Rita Lee deixou um legado imenso na música brasileira, sendo lembrada por sua criatividade, autenticidade e espírito transgressor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>MAIS SOBRE</h2>
+            </div>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="./img/projeto1.jpg" alt="Rita Lee: Uma autobiografia" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Rita Lee: Uma autobiografia</h3>
+                        <p>Autobiografia escrita por ela mesma</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/livro.jpg" alt="DR.ALEX & VOVÓ RITINHA" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>DR.ALEX & VOVÓ RITINHA</h3>
+                        <p>Uma sequência de livros infantis</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/rock.jpg" alt="Importância no Rock" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Importância no Rock</h3>
+                        <p>Conhecida como a "Rainha do Rock".</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/dita.jpg" alt="Ditadura Militar" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Ditadura Militar</h3>
+                        <p>Rita Lee enfrentou a ditadura com arte e atitude, tornando-se a artista mais censurada do período.</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/Rita Lee - Rita Lee.jpg" alt="Album: Rita Lee (1979)" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Album: Rita Lee (1979)</h3>
+                        <p>Lançado em 1979, é um dos mais importantes da carreira solo da cantora.</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/album.jpg" alt="Album: Rita Lee (1980)" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Album: Rita Lee (1980)</h3>
+                        <p>"Rita Lee" (1980), conhecido como "Lança Perfume", foi feito em parceria com Roberto de Carvalho e trouxe hits como "Lança Perfume" e "Baila Comigo", consagrando Rita no pop brasileiro.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="musicas" class="musicas">
+        <div class="container">
+            <div class="section-title">
+                <h2>OUÇA AS MÚSICAS</h2>
+            </div>
+            <div class="playlist">
+                <div class="audio-container">
+                    <h3>🎵 Mania de Você</h3>
+                    <audio controls>
+                        <source src="./audio/Mania De Você - Rita Lee (youtube).mp3" type="audio/mp3">
+                        Seu navegador não suporta áudio HTML5.
+                    </audio>
+                </div>
+                <div class="audio-container">
+                    <h3>🎵 Lança Perfume</h3>
+                    <audio controls>
+                        <source src="./audio/Lança Perfume - Rita Lee (youtube).mp3" type="audio/mp3">
+                        Seu navegador não suporta áudio HTML5.
+                    </audio>
+                </div>
+                <div class="audio-container">
+                    <h3>🎵 Erva Venenosa</h3>
+                    <audio controls>
+                        <source src="./audio/Rita Lee - Erva Venenosa (Poison Ivy) - RitaLeeVEVO (youtube).mp3" type="audio/mp3">
+                        Seu navegador não suporta áudio HTML5.
+                    </audio>
+                </div>
+                <div class="audio-container">
+                    <h3>🎵 Bem-Me-Quer</h3>
+                    <audio controls>
+                        <source src="./audio/Bem-Me-Quer - Rita Lee (youtube).mp3" type="audio/mp3">
+                        Seu navegador não suporta áudio HTML5.
+                    </audio>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>NOSSAS REDES</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Entre em contato!</h3>
+                    <p><i class="fas fa-envelope"></i> @StudioRitaLee.com</p>
+                    <p><i class="fas fa-phone"></i> +55 (11) 95103-3894</p>
+                    <p><i class="fas fa-map-marker-alt"></i> São Paulo, Brasil</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/ritalee.oficial/?locale=pt_BR"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/rita_lee"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/ritalee_oficial/"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@ritalee_oficial"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" placeholder="Seu nome">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" placeholder="Seu e-mail">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" placeholder="Sua mensagem"></textarea>
+                    </div>
+                    <button class="btn">Enviar Mensagem</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>© 2025 StudioRitaLee - O amor nos deixa patéticos</p>
+                <a href="#inicio" class="back-to-top">Voltar ao topo</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
